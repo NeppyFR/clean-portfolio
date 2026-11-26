@@ -86,9 +86,9 @@ export type SkillGroupKey = "programming" | "web" | "databases" | "tools";
  * out here. The group *labels* are not, and are translated under
  * `skillsSection.groups`.
  *
- * Grouping follows the CV. The 16 entries here are what the "16 technologies"
- * stat counts — keep them in step. PHP, Git, GitHub, .NET and MongoDB are not
- * on the CV; they were added later.
+ * Grouping follows the CV. The 19 entries here are what the "19 technologies"
+ * stat counts — keep them in step. PHP, Git, GitHub, .NET, MongoDB, Claude
+ * Code, Codex and Obsidian are not on the CV; they were added later.
  *
  * .NET sits under Tools rather than beside C#, because that group is
  * "Programming languages" and .NET is the platform, not the language — the
@@ -137,6 +137,11 @@ export const skillGroups: {
       // `dotnetcore` is the modern .NET logo; devicon's `dot-net` is the
       // legacy .NET Framework one.
       { name: ".NET", icon: devicon("dotnetcore") },
+      { name: "Claude Code", icon: devicon("claudecode") },
+      { name: "Codex", icon: devicon("codex") },
+      // devicon has no Obsidian logo, so it is served from public/ (Simple
+      // Icons, CC0), in Obsidian's own purple.
+      { name: "Obsidian", icon: "/icons/obsidian.svg" },
     ],
   },
 ];
@@ -361,7 +366,7 @@ const en = {
     ],
     stats: [
       { value: "2+", label: "Projects shipped" },
-      { value: "16", label: "Technologies" },
+      { value: "19", label: "Technologies" },
       { value: "6", label: "Languages spoken" },
     ],
   },
@@ -639,7 +644,7 @@ const de: typeof en = {
     ],
     stats: [
       { value: "2+", label: "Projekte umgesetzt" },
-      { value: "16", label: "Technologien" },
+      { value: "19", label: "Technologien" },
       { value: "6", label: "Sprachen" },
     ],
   },
