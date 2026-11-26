@@ -280,17 +280,11 @@ const en = {
   },
 
   /** Hero headline — each string is one animated line. */
-  heroLines: [
-    "Building",
-    "thoughtful applications",
-    "that solve real problems",
-    "and feel effortless",
-    "to use.",
-  ],
+  heroLines: ["I'm Angad Singh,", "an application", "developer in training."],
 
   heroStatus: {
-    label: "Currently",
-    text: "Training as an application developer near Zurich — and looking for an internship placement for Summer 2027 to Summer 2029.",
+    label: "Internship",
+    text: "I'm looking for an application development internship near Zurich from Summer 2027 to Summer 2029.",
   },
 
   nav: [
@@ -307,8 +301,8 @@ const en = {
   },
 
   highlight: {
-    heading: "Shipping polished software from day one",
-    sub: "From databases to interfaces — picking up new tools and languages along the way.",
+    heading: "What I've built",
+    sub: "I've built a grade tracker for Swiss schools, a traffic simulator and a digital twin of a production line.",
     button: { label: "View projects", href: "#projects" },
     cards: [
       { title: "JavaScript", meta: "React · Vite" },
@@ -321,13 +315,13 @@ const en = {
 
   feature: {
     /** Rendered solid black. */
-    headingStrong: "Discover the projects I've designed and built,",
+    headingStrong: "Watch traffic flow without lights,",
     /** Rendered light gray, continuing the same sentence. */
     headingMuted:
-      "that turn messy requirements into clean, reliable applications people actually enjoy using.",
+      "trigger a machine failure or explore how an online shop handles orders.",
     media: {
       title: "Traffic Mesh",
-      caption: "Emergent traffic flow — no lights, no stop signs.",
+      caption: "A traffic simulation where cars share intersections without traffic lights or stop signs.",
       href: PROJECT_LINKS.trafficMesh,
       linkLabel: "Live demo",
       playLabel: "Play preview",
@@ -360,12 +354,12 @@ const en = {
     portraitAlt: "Angad Singh",
     portraitPlaceholder: "Photo coming soon",
     paragraphs: [
-      "Application-development student near Zurich, with an appetite for the whole breadth of software — from the database through to the interface. I pick up new languages and tools as I go, and I like turning ideas into projects of my own.",
-      "My training is hands-on: I learn a tool by shipping something real with it. That's where Grade Tracker and Traffic Mesh came from — small products built end to end, from the data model out to the interface.",
+      "I'm based in Adliswil and training as an application developer at Benedict-Schule in Zurich. I like figuring out how things work, from what gets stored in a database to what someone sees on screen.",
+      "I usually learn a new tool by building something with it. With Grade Tracker, I wanted an easier way to see how weighted exams affect my average. With Traffic Mesh, I wanted to see whether cars could share intersections without traffic lights.",
       "I speak German and English fluently, Panjabi as a mother tongue, good Hindi and Urdu, and enough French to get by.",
     ],
     stats: [
-      { value: "2+", label: "Projects shipped" },
+      { value: "6", label: "Projects shipped" },
       { value: "19", label: "Technologies" },
       { value: "6", label: "Languages spoken" },
     ],
@@ -502,10 +496,10 @@ const en = {
     education: [
       {
         title: "Application Developer EFZ (in training)",
-        org: "Benedict-Schule, Zürich",
+        org: "Benedict-Schule, Zurich",
         period: "Summer 2025 – Summer 2029",
         bullets: [
-          "School-based foundation in software development — programming, databases and web.",
+          "School-based foundation in software development (programming, databases and web).",
           "The practical half runs in a company: an internship from Summer 2027 to Summer 2029.",
         ],
       },
@@ -538,15 +532,15 @@ const en = {
   },
 
   footer: {
-    heading: "Let's build something.",
-    sub: "Application developer in training, based in Adliswil near Zurich. Looking for an internship placement for Summer 2027 to Summer 2029, and open to interesting problems.",
+    heading: "Get in touch",
+    sub: "If your team takes on application development interns, I'd be happy to hear from you.",
     builtIn: "Built in Adliswil",
     navLabel: "Footer",
   },
 
   ui: {
     langSwitchLabel: "Switch language",
-    homeLabel: "Angad Singh — home",
+    homeLabel: "Angad Singh, home",
   },
 };
 
@@ -561,20 +555,19 @@ const de: typeof en = {
     wordmark: "ANGAD",
   },
 
-  // Kept to roughly the same line lengths as the English version — German
-  // runs ~25% longer, so the lines are trimmed to stop them wrapping and
-  // turning the 5-line stagger into 9 visual rows.
+  // Split so every line is one row beside the status card on desktop (checked
+  // from 1024 to 1920 px). On a phone the soft hyphen breaks the long word,
+  // leaving "entwickler EFZ." together on the next row.
   heroLines: [
-    "Ich baue",
-    "durchdachte Software,",
-    "die echte Probleme löst",
-    "und sich mühelos",
-    "bedienen lässt.",
+    "Ich bin Angad Singh",
+    "und mache eine",
+    "Ausbildung zum",
+    "Applikations­entwickler EFZ.",
   ],
 
   heroStatus: {
-    label: "Aktuell",
-    text: "In Ausbildung zum Applikationsentwickler bei Zürich — und auf der Suche nach einem Praktikumsplatz für Sommer 2027 bis Sommer 2029.",
+    label: "Praktikum",
+    text: "Ich suche einen Praktikumsplatz in der Applikationsentwicklung im Raum Zürich von Sommer 2027 bis Sommer 2029.",
   },
 
   nav: [
@@ -594,8 +587,8 @@ const de: typeof en = {
   },
 
   highlight: {
-    heading: "Ausgereifte Software vom ersten Tag an",
-    sub: "Von der Datenbank bis zum Interface — und laufend neue Tools und Sprachen dazu.",
+    heading: "Was ich entwickelt habe",
+    sub: "Ich habe einen Notenrechner für Schweizer Schulen, eine Verkehrssimulation und einen digitalen Zwilling einer Fertigungslinie entwickelt.",
     button: { label: "Projekte ansehen", href: "#projects" },
     cards: [
       { title: "JavaScript", meta: "React · Vite" },
@@ -607,12 +600,12 @@ const de: typeof en = {
   },
 
   feature: {
-    headingStrong: "Entdecke die Projekte, die ich entworfen und gebaut habe,",
+    headingStrong: "Schau zu, wie Verkehr ohne Ampeln fliesst,",
     headingMuted:
-      "die aus unklaren Anforderungen saubere, zuverlässige Applikationen machen, die man wirklich gerne benutzt.",
+      "löse einen Maschinenausfall aus oder sieh dir an, wie ein Onlineshop Bestellungen verarbeitet.",
     media: {
       title: "Traffic Mesh",
-      caption: "Emergenter Verkehrsfluss — keine Ampeln, keine Stoppschilder.",
+      caption: "Eine Verkehrssimulation, in der Autos Kreuzungen ohne Ampeln oder Stoppschilder passieren.",
       href: PROJECT_LINKS.trafficMesh,
       linkLabel: "Live-Demo",
       playLabel: "Vorschau abspielen",
@@ -638,12 +631,12 @@ const de: typeof en = {
     portraitAlt: "Angad Singh",
     portraitPlaceholder: "Foto folgt",
     paragraphs: [
-      "Lernender in der Applikationsentwicklung bei Zürich, mit Freude an der gesamten Bandbreite der Softwareentwicklung — von der Datenbank bis zur Benutzeroberfläche. Ich eigne mir laufend neue Sprachen und Werkzeuge an und setze Ideen gerne in eigenen Projekten um.",
-      "Meine Ausbildung ist praxisnah: Ein Tool lerne ich, indem ich etwas Echtes damit baue. Genau so sind Grade Tracker und Traffic Mesh entstanden — kleine Produkte, von Grund auf gebaut, vom Datenmodell bis zur Oberfläche.",
-      "Ich spreche fliessend Deutsch und Englisch, Panjabi als Muttersprache, gut Hindi und Urdu — und genug Französisch, um durchzukommen.",
+      "Ich wohne in Adliswil und mache meine Ausbildung zum Applikationsentwickler EFZ an der Benedict-Schule in Zürich. Mich interessiert, wie eine App funktioniert, von den Daten in der Datenbank bis zu dem, was man auf dem Bildschirm sieht.",
+      "Neue Tools lerne ich am besten kennen, wenn ich damit etwas baue. Mit Grade Tracker wollte ich einfacher sehen, wie sich unterschiedlich gewichtete Prüfungen auf meinen Durchschnitt auswirken. Mit Traffic Mesh wollte ich ausprobieren, ob Autos auch ohne Ampeln durch Kreuzungen kommen.",
+      "Ich spreche fliessend Deutsch und Englisch, Panjabi als Muttersprache, gut Hindi und Urdu sowie genug Französisch, um durchzukommen.",
     ],
     stats: [
-      { value: "2+", label: "Projekte umgesetzt" },
+      { value: "6", label: "Projekte umgesetzt" },
       { value: "19", label: "Technologien" },
       { value: "6", label: "Sprachen" },
     ],
@@ -763,7 +756,7 @@ const de: typeof en = {
         org: "Benedict-Schule, Zürich",
         period: "Sommer 2025 – Sommer 2029",
         bullets: [
-          "Schulisch organisierte Grundbildung in Softwareentwicklung — Programmierung, Datenbanken und Web.",
+          "Schulisch organisierte Grundbildung in Softwareentwicklung (Programmierung, Datenbanken und Web).",
           "Der praktische Teil findet im Betrieb statt: ein Praktikum von Sommer 2027 bis Sommer 2029.",
         ],
       },
@@ -796,15 +789,15 @@ const de: typeof en = {
   },
 
   footer: {
-    heading: "Bauen wir etwas zusammen.",
-    sub: "Applikationsentwickler EFZ in Ausbildung, mit Sitz in Adliswil bei Zürich. Auf der Suche nach einem Praktikumsplatz für Sommer 2027 bis Sommer 2029 und offen für spannende Probleme.",
+    heading: "Kontakt",
+    sub: "Wenn dein Team Praktikumsplätze in der Applikationsentwicklung anbietet, freue ich mich über deine Nachricht.",
     builtIn: "Gebaut in Adliswil",
     navLabel: "Fusszeile",
   },
 
   ui: {
     langSwitchLabel: "Sprache wechseln",
-    homeLabel: "Angad Singh — Startseite",
+    homeLabel: "Angad Singh, Startseite",
   },
 };
 

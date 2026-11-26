@@ -14,10 +14,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: `${site.name} — ${site.role}`,
+  title: `${site.name}, ${site.role}`,
   description: `${site.name}, ${site.role} based ${site.location}. Building thoughtful applications that solve real problems.`,
   openGraph: {
-    title: `${site.name} — ${site.role}`,
+    title: `${site.name}, ${site.role}`,
     description: `${site.role} based ${site.location}.`,
     type: "website",
   },

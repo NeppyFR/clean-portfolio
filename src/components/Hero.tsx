@@ -169,7 +169,7 @@ export function Hero() {
                   href={missing ? undefined : s.href}
                   aria-label={s.label}
                   aria-disabled={missing || undefined}
-                  title={missing ? `${s.label} — link not set yet` : s.label}
+                  title={missing ? `${s.label} (link not set yet)` : s.label}
                   target={s.href.startsWith("http") ? "_blank" : undefined}
                   rel={s.href.startsWith("http") ? "noreferrer" : undefined}
                   className={`flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-ink-muted transition-colors duration-300 ${
