@@ -359,7 +359,7 @@ const en = {
       "I speak German and English fluently, Panjabi as a mother tongue, good Hindi and Urdu, and enough French to get by.",
     ],
     stats: [
-      { value: "6", label: "Projects shipped" },
+      { value: "6+", label: "Projects shipped" },
       { value: "19", label: "Technologies" },
       { value: "6", label: "Languages spoken" },
     ],
@@ -636,7 +636,7 @@ const de: typeof en = {
       "Ich spreche fliessend Deutsch und Englisch, Panjabi als Muttersprache, gut Hindi und Urdu sowie genug Französisch, um durchzukommen.",
     ],
     stats: [
-      { value: "6", label: "Projekte umgesetzt" },
+      { value: "6+", label: "Projekte umgesetzt" },
       { value: "19", label: "Technologien" },
       { value: "6", label: "Sprachen" },
     ],
