@@ -86,13 +86,14 @@ export type SkillGroupKey = "programming" | "web" | "databases" | "tools";
  * out here. The group *labels* are not, and are translated under
  * `skillsSection.groups`.
  *
- * Grouping follows the CV. The 19 entries here are what the "19 technologies"
+ * Grouping follows the CV. The 23 entries here are what the "23 technologies"
  * stat counts — keep them in step. PHP, Git, GitHub, .NET, MongoDB, Claude
- * Code, Codex and Obsidian are not on the CV; they were added later.
+ * Code, Codex, Obsidian, VMware, VirtualBox, XAMPP and Node.js are not on the
+ * CV; they were added later.
  *
- * .NET sits under Tools rather than beside C#, because that group is
- * "Programming languages" and .NET is the platform, not the language — the
- * same reason HTML and CSS live under Web.
+ * .NET and Node.js sit under Tools rather than beside C# and JavaScript,
+ * because that group is "Programming languages" and they are platforms, not
+ * languages — the same reason HTML and CSS live under Web.
  */
 export const skillGroups: {
   key: SkillGroupKey;
@@ -134,9 +135,17 @@ export const skillGroups: {
       { name: "Git", icon: devicon("git") },
       { name: "GitHub", icon: devicon("github") },
       { name: "Docker", icon: devicon("docker") },
+      // devicon has no VMware, VirtualBox or XAMPP logo, so these three are
+      // served from public/ like Obsidian (Simple Icons, CC0), in each brand's
+      // own colour. VMware's logo is a wide "vmware" wordmark, unreadable in a
+      // 26 px square, so its icon is the wordmark's "vm" on a VMware-grey tile.
+      { name: "VMware", icon: "/icons/vmware.svg" },
+      { name: "VirtualBox", icon: "/icons/virtualbox.svg" },
+      { name: "XAMPP", icon: "/icons/xampp.svg" },
       // `dotnetcore` is the modern .NET logo; devicon's `dot-net` is the
       // legacy .NET Framework one.
       { name: ".NET", icon: devicon("dotnetcore") },
+      { name: "Node.js", icon: devicon("nodejs") },
       { name: "Claude Code", icon: devicon("claudecode") },
       { name: "Codex", icon: devicon("codex") },
       // devicon has no Obsidian logo, so it is served from public/ (Simple
@@ -360,7 +369,7 @@ const en = {
     ],
     stats: [
       { value: "6+", label: "Projects shipped" },
-      { value: "19", label: "Technologies" },
+      { value: "23", label: "Technologies" },
       { value: "6", label: "Languages spoken" },
     ],
   },
@@ -637,7 +646,7 @@ const de: typeof en = {
     ],
     stats: [
       { value: "6+", label: "Projekte umgesetzt" },
-      { value: "19", label: "Technologien" },
+      { value: "23", label: "Technologien" },
       { value: "6", label: "Sprachen" },
     ],
   },
